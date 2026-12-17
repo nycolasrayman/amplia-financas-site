@@ -1,4 +1,3 @@
-var WHATSAPP = "https://wa.me/5541988851444";
 var CONFIG = {
   precos: {
     mensal: { tabela:"", valor:"24,90", periodo:"/mês", equivale:"" },
@@ -25,13 +24,14 @@ var CONFIG = {
     var eq = $("#p-eq");
     eq.hidden = !p.equivale;
     if (p.equivale) eq.textContent = p.equivale;
-    var mensal = ciclo === "mensal";
-    $("#btn-cartao").disabled = !mensal;
-    $("#btn-cartao").textContent = mensal ? "Assinar pelo WhatsApp" : "Plano anual volta em breve";
+    var linkCartao = ciclo === "anual" ? CONFIG.links.cartaoAnual : CONFIG.links.cartaoMensal;
+    var okCartao = pronto(linkCartao);
+    $("#btn-cartao").disabled = !okCartao;
+    $("#btn-cartao").textContent = okCartao ? (ciclo === "mensal" ? "Começar meu teste grátis" : "Assinar anual por R$ 249,90") : "Cartão indisponível no momento";
     var pixOk = ciclo === "anual" && pronto(CONFIG.links.pixAnual);
     $("#btn-pix").hidden = true; $("#btn-pix").style.display = "none";
     $("#btn-pix").disabled = !pixOk;
-    $("#aviso").textContent = ciclo === "anual" ? "O plano anual está temporariamente indisponível. Por enquanto, assine o mensal." : "Você abre o WhatsApp com a mensagem \"amplia assinar\" pronta e recebe o link da Stripe.";
+    $("#aviso").textContent = ciclo === "anual" ? "Plano anual: R$ 249,90 na contratação, sem período grátis." : "Primeira cobrança de R$ 24,90 após o período grátis.";
     var c = CONFIG.contador;
     $("#vagas").hidden = !c.mostrar;
     if (c.mostrar){
@@ -46,9 +46,20 @@ var CONFIG = {
       render();
     });
   });
-  /* Checkout sempre pelo bot: ele gera o link Stripe com o ID interno do usuario.
-     Link direto daqui enviava o telefone, que o backend nao reconhece. */
-  function ir(){ window.location.href = WHATSAPP + "?text=" + encodeURIComponent("amplia assinar"); }
-  $("#btn-cartao").addEventListener("click", function(){ if (ciclo === "mensal") ir(); });
+  var campo = $("#whats");
+  campo.addEventListener("input", function(){
+    var d = campo.value.replace(/\D/g, "").slice(0, 11), v = d;
+    if (d.length > 2) v = "(" + d.slice(0,2) + ") " + d.slice(2);
+    if (d.length > 6) { var corte = d.length === 11 ? 7 : 6; v = "(" + d.slice(0,2) + ") " + d.slice(2, corte) + "-" + d.slice(corte); }
+    campo.value = v; $("#erro").textContent = "";
+  });
+  function numero(){
+    var d = campo.value.replace(/\D/g, "");
+    if (d.length < 10 || d.length > 11){ $("#erro").textContent = "Falta o DDD ou algum dígito. Escreva os 11 números."; campo.focus(); return null; }
+    return "55" + d;
+  }
+  function ir(link){ var wa = numero(); if (!wa) return; window.location.href = link + (link.indexOf("?") > -1 ? "&" : "?") + "client_reference_id=" + wa; }
+  $("#btn-cartao").addEventListener("click", function(){ ir(ciclo === "anual" ? CONFIG.links.cartaoAnual : CONFIG.links.cartaoMensal); });
+  $("#btn-pix").addEventListener("click", function(){ ir(CONFIG.links.pixAnual); });
   render();
 })();
