@@ -9,7 +9,7 @@ diferentes em um panorama único, mostra para onde o dinheiro está indo, acompa
 e simula compras antes da decisão.
 
 Idioma: português do Brasil. Público: pessoas físicas e micro-empreendedores (MEI) no Brasil.
-Status: MVP em testes.
+Status: MVP em testes. 7 dias grátis, sem cartão, a partir da primeira conversa no WhatsApp.
 CNPJ: 66.749.971/0001-47
 ## O que ele faz
 
@@ -21,7 +21,7 @@ CNPJ: 66.749.971/0001-47
 - **Metas ativas**: a meta monitora as compras em vez de ficar decorativa.
 - **Simulação de compra**: responde "posso comprar?" com conta feita, não com achismo.
 - **Projeção do mês**: estima como o mês termina antes de ele terminar.
-- **Personas**: o tom da resposta é escolhido pelo usuário — Sério, Julius ou Debochado.
+- **Personas**: o tom da resposta é escolhido pelo usuário: Helena (séria), Caio (debochado) ou Julius (econômico).
 
 ## Diferenciais
 
@@ -34,12 +34,12 @@ CNPJ: 66.749.971/0001-47
 
 - [Site](https://ampliafinancas.com.br/): página principal, com demonstração interativa da conversa.
 - [Começar no WhatsApp](https://wa.me/5541988851444): abre a conversa com o assistente.
-- [Como funciona](https://ampliafinancas.com.br/#tour): passo a passo do funcionamento.
-- [Demonstração](https://ampliafinancas.com.br/#demo): simulação da conversa na própria página.
+- [Como funciona](https://ampliafinancas.com.br/#registro): passo a passo do funcionamento.
+- [Demonstração](https://ampliafinancas.com.br/#testar): simulação da conversa na própria página.
 - [Recursos](https://ampliafinancas.com.br/#recursos): lista de funcionalidades.
-- [Política de Privacidade](https://ampliafinancas.com.br/#privacidade)
-- [Termos de Uso](https://ampliafinancas.com.br/#termos)
-- [Exclusão de dados](https://ampliafinancas.com.br/#exclusao-dados)
+- [Política de Privacidade](https://ampliafinancas.com.br/privacidade)
+- [Termos de Uso](https://ampliafinancas.com.br/termos)
+- [Exclusão de dados](https://ampliafinancas.com.br/exclusao-dados)
 
 ## Notas
 
