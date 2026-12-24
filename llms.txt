@@ -9,7 +9,7 @@ diferentes em um panorama único, mostra para onde o dinheiro está indo, acompa
 e simula compras antes da decisão.
 
 Idioma: português do Brasil. Público: pessoas físicas e micro-empreendedores (MEI) no Brasil.
-Status: MVP em testes. 7 dias grátis, sem cartão, a partir da primeira conversa no WhatsApp.
+Status: MVP em testes. 7 dias grátis, sem cartão, a partir da primeira conversa no WhatsApp. 7 dias grátis, sem cartão, a partir da primeira conversa no WhatsApp.
 CNPJ: 66.749.971/0001-47
 ## O que ele faz
 
