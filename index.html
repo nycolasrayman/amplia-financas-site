@@ -92,7 +92,7 @@
 <meta name="theme-color" content="#070D0B">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/pagina.css">
-</head>
+<link rel="modulepreload" href="/js/inicio.js"><link rel="modulepreload" href="/js/p-XEZJGH5A.js"><link rel="modulepreload" href="/js/p-PMAFIEJZ.js"></head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
 <header class="topo"><a href="#abertura" aria-label="Amplia Finanças, início"><img src="/logo.svg" alt="Amplia Finanças"></a><nav aria-label="Principal"><a href="#registro">Como funciona</a><a href="#recursos">Recursos</a><a href="#preco">Preço</a><a href="#perguntas">Dúvidas</a><a class="forte" href="#testar">Testar aqui</a></nav></header>
@@ -101,7 +101,7 @@
 <section id="abertura"><div class="miolo">
 <div class="texto"><h1>Dinheiro tem conversa.</h1><p class="sub">Seu dinheiro está em vários bancos e a real em lugar nenhum. O Amplia junta o que você manda e responde em português, no WhatsApp.</p>
 <div class="botoes"><a class="botao" href="https://wa.me/5541988851444">Começar no WhatsApp</a><a class="botao vazio" href="#testar">Testar aqui</a></div><p class="miudo">7 dias grátis, sem cartão. Depois, R$&nbsp;24,90/mês.</p></div>
-<div class="objeto" id="o-abertura"><p class="so3d">Você manda “gastei 25 no mercado” e vira um registro: Mercado, R$&nbsp;25,00.</p></div>
+<div class="objeto" id="o-abertura"><picture class="retrato" style="--x:6.29%;--y:56.00%;--t:-50.83%;--w:96.38%;--X:9.00%;--Y:52.00%;--T:-45.38%;--W:104.50%"><source media="(min-width:900px)" srcset="/cena-inicio-pc.webp" width="1254" height="1124"><img src="/cena-inicio-ip.webp" width="1012" height="906" alt="" fetchpriority="high"></picture><p class="so3d">Você manda “gastei 25 no mercado” e vira um registro: Mercado, R$&nbsp;25,00.</p></div>
 </div></section>
 
 <section id="registro" class="trilha"><div class="palco"><div class="miolo">
@@ -136,12 +136,13 @@
 </div></section>
 
 <section id="pessoas" class="pausa"><div class="miolo preso"><div id="demo">
-<div class="cabeca"><h2>Quem vai acompanhar suas finanças?</h2><p class="sub">Escolha quem responde e conte um gasto. Muda a forma de falar. Os registros e as contas são sempre os mesmos.</p></div>
+<div class="cabeca"><h2>Quem vai acompanhar suas finanças?</h2><p class="sub">Escolha quem acompanha você e conte um gasto. Cada um reage e responde do seu jeito. Os registros e as contas são sempre os mesmos.</p></div>
 <div class="nomes" id="testar" role="group" aria-label="Quem responde"><button type="button" aria-pressed="false" data-v="helena"><b>Helena</b><span>Séria, precisa e direta.</span></button><button type="button" aria-pressed="true" data-v="caio"><b>Caio</b><span>Debochado, com ironia útil.</span></button><button type="button" aria-pressed="false" data-v="julius"><b>Julius</b><span>Economia radical com bom humor.</span></button></div>
-<div class="cena"><div id="pessoa"></div><p id="resposta"></p></div>
+<div class="cena"><div id="pessoa"><img class="gente fica" src="/caio.webp" width="720" height="1040" alt="" loading="lazy"></div><p id="resposta"></p></div>
 <div class="lado"><div id="resultado"><p id="rotulo"></p><p id="valor"></p><p id="nome"></p></div>
 <form id="envio" autocomplete="off"><input id="texto" aria-label="O que você gastou ou recebeu" placeholder="Escreva um gasto" enterkeyhint="send" maxlength="90"><button aria-label="Registrar"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 16.5v-13M4.5 9 10 3.5 15.5 9"/></svg></button></form>
-<div class="exemplos" role="group" aria-label="Exemplos"><button type="button">oi</button><button type="button">38 no almoço</button><button type="button">450 numa piscina inflável</button><button type="button">guardei 200 pra viagem</button><button type="button">1200 de aluguel</button><button type="button">quanto foi de delivery?</button></div>
+<p id="dica"></p>
+<div class="exemplos" role="group" aria-label="Exemplos"><button type="button">38 no almoço</button><button type="button">450 numa piscina inflável</button><button type="button">guardei 200 pra viagem</button><button type="button">1200 de aluguel</button><button type="button">recebi 300 de um freela</button></div>
 <div class="extrato"><div class="linha saldo"><span id="mes-nome"></span><span id="saldo-valor"></span></div><h3>Últimos lançamentos</h3><ul id="lista"></ul></div>
 <p class="miudo">Demonstração com valores de exemplo. Nada do que você escrever é guardado.</p></div>
 <p class="sr" role="status" id="aviso"></p>
