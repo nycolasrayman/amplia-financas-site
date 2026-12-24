@@ -1,57 +1,32 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Open Finance no Amplia — Entenda como funciona | Amplia Finanças</title>
 <meta name="description" content="Entenda o que é Open Finance, como o compartilhamento de dados bancários funciona, quais são os seus controles e o que o Amplia Finanças está preparando.">
-<meta name="robots" content="index,follow">
-<meta name="theme-color" content="#07110d">
-<meta name="color-scheme" content="dark">
 <link rel="canonical" href="https://ampliafinancas.com.br/open-finance">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Amplia Finanças">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:url" content="https://ampliafinancas.com.br/open-finance">
-<meta property="og:title" content="Open Finance no Amplia — Suas contas, uma visão mais clara">
-<meta property="og:description" content="Conheça o Open Finance, o consentimento bancário e a futura integração do Amplia Finanças.">
-<meta property="og:image" content="https://ampliafinancas.com.br/og-image.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/legal.css">
-<style>
-.steps{counter-reset:step;list-style:none;margin:16px 0 24px;padding:0 0 0 8px}
-.steps li{position:relative;counter-increment:step;margin:0 0 0 16px;padding:5px 0 20px 28px;border-left:1px solid var(--line)}
-.steps li:last-child{border-left-color:transparent;padding-bottom:3px}
-.steps li::before{content:counter(step);position:absolute;left:-16px;top:3px;display:grid;place-items:center;width:31px;height:31px;border-radius:50%;font-size:.8rem;font-weight:800;background:#123322;color:var(--mint);border:1px solid rgba(140,255,191,.32)}
-.steps strong{display:block;color:var(--ink);margin-bottom:3px}
-.steps p{margin:0}
-.faq details{border-bottom:1px solid rgba(255,255,255,.1);padding:15px 0}
-.faq summary{cursor:pointer;color:var(--ink);font-weight:650;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:18px}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";font-size:1.3rem;color:var(--mint);font-weight:500}
-.faq details[open] summary::after{content:"−"}
-.faq details p{margin:12px 0 4px}
-.pretitle{color:var(--muted);font-size:.88rem}
-@media(max-width:760px){.steps li{padding-left:26px}}
-</style>
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Amplia Finanças">
+<meta name="format-detection" content="telephone=no">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Amplia Finanças"><meta property="og:locale" content="pt_BR">
+<meta property="og:url" content="https://ampliafinancas.com.br/open-finance"><meta property="og:title" content="Open Finance no Amplia — Suas contas, uma visão mais clara"><meta property="og:description" content="Conheça o Open Finance, o consentimento bancário e a futura integração do Amplia Finanças.">
+<meta property="og:image" content="https://ampliafinancas.com.br/og-image.png"><meta property="og:image:type" content="image/png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Helena, Caio e Julius, do Amplia Finanças">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Open Finance no Amplia — Suas contas, uma visão mais clara"><meta name="twitter:description" content="Conheça o Open Finance, o consentimento bancário e a futura integração do Amplia Finanças."><meta name="twitter:image" content="https://ampliafinancas.com.br/og-image.png">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<meta name="theme-color" content="#070D0B">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/pagina.css">
+<link rel="stylesheet" href="/internas.css">
 </head>
-<body>
-<nav class="nav"><div class="wrap"><a class="brand" href="/"><img src="/icon-512.png" width="32" height="32" alt="">Amplia Finanças</a><a class="back" href="/">← Voltar ao site</a></div></nav>
-<header class="hero"><div class="wrap">
-<div class="kicker">Seu dinheiro, suas escolhas</div>
-<h1>Open Finance no Amplia</h1>
-<p class="lead">Entenda como o compartilhamento autorizado de dados bancários pode ajudar você a enxergar melhor suas finanças — e como pretendemos levar essa experiência para o WhatsApp.</p>
-<p class="meta">Página informativa · Atualizada em 1º de dezembro de 2026</p>
-<div class="notice"><strong>Integração em implantação.</strong> O acesso automático a informações bancárias ainda não está disponível no Amplia Finanças. Hoje, você registra e consulta informações que envia ao assistente. A conexão por Open Finance dependerá de conclusão técnica, contratual e validação de segurança. Esta página não solicita autorizações nem conecta bancos.</div>
-</div></header>
-<main class="wrap layout">
-<aside class="toc" aria-label="Navegação nesta página">
-<b>Nesta página</b>
+<body data-cena="consentimento">
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo"><a href="/" aria-label="Amplia Finanças, início"><img src="/logo.svg" alt="Amplia Finanças"></a><nav aria-label="Principal"><a href="/#registro">Como funciona</a><a href="/#recursos">Recursos</a><a href="/assinar">Preço</a><a href="/#perguntas">Dúvidas</a><a class="forte" href="/#testar">Testar aqui</a></nav></header>
+<main id="conteudo">
+<section class="entrada" id="entrada"><div class="miolo"><div class="texto"><h1>Open Finance no Amplia</h1><p class="sub">Entenda como o compartilhamento autorizado de dados bancários pode ajudar você a enxergar melhor suas finanças — e como pretendemos levar essa experiência para o WhatsApp.</p><p class="miudo">Página informativa · Atualizada em 1º de dezembro de 2026</p></div><div class="objeto" id="objeto"><p class="so3d">Blocos de dados que só atravessam quando você autoriza.</p></div></div></section>
+<div class="miolo leitura"><nav class="indice" aria-label="Nesta página"><details><summary>Nesta página</summary>
 <a href="#conceito">1. O que é</a>
 <a href="#beneficios">2. Para que servirá</a>
 <a href="#funcionamento">3. Como funcionará</a>
@@ -61,8 +36,7 @@
 <a href="#visao">7. Visão futura</a>
 <a href="#duvidas">8. Dúvidas frequentes</a>
 <a href="#acompanhar">9. Saiba mais</a>
-</aside>
-<article>
+</details></nav><article><p class="resumo"><strong>Integração em implantação.</strong> O acesso automático a informações bancárias ainda não está disponível no Amplia Finanças. Hoje, você registra e consulta informações que envia ao assistente. A conexão por Open Finance dependerá de conclusão técnica, contratual e validação de segurança. Esta página não solicita autorizações nem conecta bancos.</p>
 <section id="conceito">
 <h2>1. O que é Open Finance?</h2>
 <p>Open Finance é o sistema brasileiro de compartilhamento padronizado de dados e serviços financeiros. Com sua autorização, informações que estão em uma instituição podem ser compartilhadas com outra participante para uma finalidade específica — como oferecer uma visão mais organizada das suas finanças.</p>
@@ -138,10 +112,11 @@
 <section id="acompanhar">
 <h2>9. Entenda melhor e acompanhe</h2>
 <p>Se você quer começar a organizar sua vida financeira hoje, pode conhecer as funcionalidades atuais do Amplia. Se quer saber mais sobre a integração futura, consulte esta página ou escreva para <a href="mailto:suporte@ampliafinancas.com.br?subject=Open%20Finance%20no%20Amplia">suporte@ampliafinancas.com.br</a>.</p>
-<div class="actions"><a class="btn primary" href="/">Conhecer o Amplia</a><a class="btn secondary" href="/privacidade">Como tratamos seus dados</a></div>
+<div class="botoes"><a class="botao" href="/">Conhecer o Amplia</a><a class="botao vazio" href="/privacidade">Como tratamos seus dados</a></div>
 <p class="pretitle">Fonte sobre o funcionamento regulado do sistema: <a href="https://www.bcb.gov.br/meubc/faqs/s/open-finance" target="_blank" rel="noopener noreferrer">Banco Central do Brasil — Perguntas frequentes</a>.</p>
 </section>
-</article></main>
-<footer><div class="wrap">© 2026 Amplia Finanças · CNPJ 66.749.971/0001-47<div class="footlinks"><a href="/">Início</a><a href="/open-finance" aria-current="page">Open Finance</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos</a><a href="/cookies">Cookies</a><a href="/cancelamento">Cancelamento e reembolso</a><a href="/exclusao-dados">Exclusão de dados</a></div></div></footer>
+</article></div></main>
+<footer><div class="miolo"><nav aria-label="Rodapé"><a href="/assinar">Assinar</a><a href="/open-finance">Open Finance</a><a href="/privacidade">Privacidade</a><a href="/termos">Termos</a><a href="/cookies">Cookies</a><a href="/cancelamento">Cancelamento e reembolso</a><a href="/exclusao-dados">Exclusão de dados</a><button type="button" id="pausa">Pausar animação</button></nav><p>CNPJ 66.749.971/0001-47 · <a href="mailto:suporte@ampliafinancas.com.br">suporte@ampliafinancas.com.br</a></p></div></footer>
+<script type="module" src="/js/tela.js"></script>
 </body>
 </html>

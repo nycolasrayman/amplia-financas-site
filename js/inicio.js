@@ -1,0 +1,1 @@
+var o={"#top":"#abertura","#tour":"#registro","#demo":"#testar","#privacidade":"/privacidade","#termos":"/termos","#exclusao-dados":"/exclusao-dados","#open-finance":"/open-finance","#futuro":"/open-finance"}[location.hash];o&&location.replace(o);import("./p-UJCLX4HY.js");
