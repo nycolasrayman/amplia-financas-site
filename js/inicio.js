@@ -1,1 +1,1 @@
-var o={"#top":"#abertura","#tour":"#registro","#demo":"#testar","#privacidade":"/privacidade","#termos":"/termos","#exclusao-dados":"/exclusao-dados","#open-finance":"/open-finance","#futuro":"/open-finance"}[location.hash];o&&location.replace(o);import("./p-DF3NGT4F.js");
+var o={"#top":"#abertura","#tour":"#registro","#demo":"#testar","#privacidade":"/privacidade","#termos":"/termos","#exclusao-dados":"/exclusao-dados","#open-finance":"/open-finance","#futuro":"/open-finance"}[location.hash];o&&location.replace(o);import("./p-27F5WLSV.js");
